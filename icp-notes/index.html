@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="个人原创文章的备份，记录日常生活、个人随笔与备忘事项。">
+    <title>个人的原创随笔和备忘</title>
+    <style>
+        * { box-sizing: border-box; }
+        :root {
+            color-scheme: dark;
+            --bg: #101b1a;
+            --card: #172523;
+            --gold: #c6aa78;
+            --text: #e9ece7;
+            --muted: #a6b5ad;
+            --line: rgba(255, 255, 255, .12);
+        }
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+            line-height: 1.9;
+        }
+        a { color: inherit; text-decoration: none; }
+        a:hover { color: var(--gold); }
+        a:focus-visible { outline: 2px solid var(--gold); outline-offset: 5px; }
+        .container { width: min(960px, 88%); margin: auto; }
+        header { border-bottom: 1px solid var(--line); }
+        nav {
+            min-height: 76px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+        .logo { color: var(--gold); font-weight: 600; letter-spacing: 3px; }
+        .nav-links { display: flex; gap: 24px; color: var(--muted); font-size: .875rem; }
+        .hero { padding: 70px 0 55px; }
+        .eyebrow { margin: 0 0 16px; color: var(--gold); font-size: .875rem; letter-spacing: 3px; }
+        h1 { margin: 0; font-size: clamp(2rem, 5vw, 3.25rem); font-weight: 500; line-height: 1.4; }
+        .intro { max-width: 640px; margin: 22px 0 0; color: var(--muted); }
+        .section { padding: 36px 0 44px; border-top: 1px solid var(--line); }
+        .section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 22px; }
+        h2 { margin: 0; font-size: 1.375rem; font-weight: 500; }
+        .section-heading span { color: var(--muted); font-size: .875rem; }
+        .entries { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+        article { padding: 26px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; }
+        .category { margin: 0 0 16px; color: var(--gold); font-size: .875rem; }
+        h3 { margin: 0 0 12px; font-size: 1.125rem; font-weight: 500; }
+        article p:last-child { margin: 0; color: var(--muted); }
+        .about { max-width: 740px; margin: 18px 0 0; color: var(--muted); }
+        .notice { margin: 18px 0 0; padding-left: 16px; border-left: 2px solid var(--gold); color: var(--muted); font-size: .875rem; }
+        footer { padding: 24px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: .875rem; text-align: center; }
+        footer p { margin: 0; }
+        @media (max-width: 700px) {
+            nav { min-height: 68px; }
+            .nav-links { gap: 16px; }
+            .hero { padding: 48px 0 38px; }
+            .entries { grid-template-columns: 1fr; }
+            .section-heading { display: block; }
+            .section-heading span { display: block; margin-top: 4px; }
+            article { padding: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="container" aria-label="主导航">
+            <a class="logo" href="#home">随笔与备忘</a>
+            <div class="nav-links">
+                <a href="#notes">文字记录</a>
+                <a href="#about">关于本站</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container" id="home">
+        <section class="hero" aria-labelledby="page-title">
+            <p class="eyebrow">生活有迹，文字留存</p>
+            <h1 id="page-title">个人的原创随笔和备忘</h1>
+            <p class="intro">这里存放我平时写下的一些文字，作为个人原创文章的备份。记一点日常，写一点感想，也为容易忘记的小事留一份记录。</p>
+        </section>
+
+        <section class="section" id="notes" aria-labelledby="notes-title">
+            <div class="section-heading">
+                <h2 id="notes-title">文字记录</h2>
+                <span>个人日记 · 原创随笔 · 备忘记录</span>
+            </div>
+            <!-- 以下三篇为示例文字，可替换为本人的原创记录。 -->
+            <div class="entries">
+                <article>
+                    <p class="category">个人日记</p>
+                    <h3>留一点时间给散步</h3>
+                    <p>傍晚出门走了走，没有特意安排路线。路边的树叶落了几片，天色也慢慢暗下来。走得慢一些，才发现熟悉的街道每天都有一点不同。</p>
+                </article>
+                <article>
+                    <p class="category">原创随笔</p>
+                    <h3>写下来，就不容易忘</h3>
+                    <p>有些想法出现时很清楚，过几天却只剩模糊的印象。于是试着随手写下几句，不必完整，也不急着整理。日后再读，仍能想起当时的心情。</p>
+                </article>
+                <article>
+                    <p class="category">备忘记录</p>
+                    <h3>给日常留一点余地</h3>
+                    <p>读过的书及时记下感想，散落的笔记定期归档，重要的文字留好备份。待办事项不必列得太满，先把眼前的一件小事认真做完。</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="about" aria-labelledby="about-title">
+            <h2 id="about-title">关于本站</h2>
+            <p class="about">这是我的个人文字存档，用于备份平时撰写的原创文章，内容包括个人日记、个人随笔和个人备忘记录，供自己整理与回顾，也供访客阅读。</p>
+            <p class="notice">本站仅展示站主发布的文字，无用户生成内容（UGC），不提供登录、注册、投稿或评论功能，不收集用户隐私信息。</p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>个人的原创随笔和备忘 · 记录日常，留存片刻</p>
+            <!-- 获得该域名的备案号后，在此填写真实备案号并展示链接：
+            <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">此处填写该域名的真实备案号</a>
+            -->
+        </div>
+    </footer>
+</body>
+</html>
