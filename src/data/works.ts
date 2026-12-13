@@ -17,7 +17,7 @@ export const works: Work[] = [
       "基于 Cocos 游戏引擎，首创全新消除玩法。从核心机制到完整商业化链路，将创意表达、游戏体验与产品价值连接成一个完整系统。",
     englishDescription:
       "Built with the Cocos game engine around an original match-game mechanic. From core gameplay to a complete commercialization model, connecting creative ideas, player experience and product value.",
-    title: "种菜农场花园消除",
+    title: "蔬菜乐消除",
     englishTitle: "Farm & Garden Match",
     category: "game",
     qr: "/media/works/farm-garden.jpg",
