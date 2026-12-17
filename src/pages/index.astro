@@ -2,8 +2,7 @@
 import Shell from '../components/Shell.astro';
 import WorkCard from '../components/WorkCard.astro';
 import { works, workCategories } from '../data/works';
-import { readFileSync } from 'node:fs';
-const lorenzArtwork = readFileSync('public/media/lorenz-attractor.svg', 'utf8');
+import lorenzArtwork from '../assets/lorenz-attractor.svg?raw';
 import WechatList from '../components/WechatList.astro';
 import { documents, resources, wechat } from '../lib/content';
 const product = documents.filter(d => d.category === '产品理念').sort((a,b) => a.slug.localeCompare(b.slug));

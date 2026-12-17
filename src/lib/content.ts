@@ -34,10 +34,7 @@ function walk(dir: string): string[] {
 }
 export const documents = walk(root).map((file) => {
   const slug = file.slice(root.length + 1).replace(/\.md$/, "");
-  const source = readFileSync(file, "utf8").replace(
-    /<font[^>]*>.*?<\/font>/g,
-    "",
-  );
+  const source = readFileSync(file, "utf8");
   const title = source.match(/^# (.+)$/m)?.[1].trim() || slug;
   const category = slug.startsWith("product/")
     ? "产品理念"

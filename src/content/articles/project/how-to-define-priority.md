@@ -1,4 +1,3 @@
-<font size="8">BLOG</font>
 # 项目执行的优先级是什么？
 
 答案是：以交付商业价值的紧迫性执行项目（Execute project with the urgency required to deliver business value）

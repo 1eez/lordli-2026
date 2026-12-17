@@ -12,11 +12,7 @@ Midjourney、Dall-E3、Stable Diffusion、Sora、AIGC、……这几年爆火的
 
 ## 1️⃣ ／ AI到底是个啥？
 
-<strong>
-
-![这几年爆火的AI绘画是咋做到的？ · 配图 1](/media/wechat/how-ai-paints/01.webp)
-
-</strong>
+<hr class="chapter-rule">
 
 <strong>AI就是算法。</strong>
 
@@ -26,11 +22,7 @@ Midjourney、Dall-E3、Stable Diffusion、Sora、AIGC、……这几年爆火的
 
 ## 2️⃣ ／ AI的本质是啥？
 
-<strong>
-
-![这几年爆火的AI绘画是咋做到的？ · 配图 2](/media/wechat/how-ai-paints/02.webp)
-
-</strong>
+<hr class="chapter-rule">
 
 <strong>AI的本质是压缩。</strong>无论是爆火的ChatGPT（是的，这玩意也没有中文名，我爸管它叫机器人写字）还是我们今天讲的Stable Diffusion，他们的本质都是压缩。
 
@@ -42,11 +34,7 @@ Midjourney、Dall-E3、Stable Diffusion、Sora、AIGC、……这几年爆火的
 
 ## 3️⃣ ／ 几个字怎么就变成照片了呢？‍
 
-<strong>
-
-![这几年爆火的AI绘画是咋做到的？ · 配图 3](/media/wechat/how-ai-paints/03.webp)
-
-</strong>
+<hr class="chapter-rule">
 
 本质上就是压缩和解压缩。来，学两个你本来就会的AI专业装B词儿，<strong>训练和推理。</strong>
 
@@ -70,11 +58,7 @@ Midjourney、Dall-E3、Stable Diffusion、Sora、AIGC、……这几年爆火的
 
 ## 4️⃣ ／ 具体是怎么画出来的呢？‍
 
-<strong>
-
-![这几年爆火的AI绘画是咋做到的？ · 配图 4](/media/wechat/how-ai-paints/04.webp)
-
-</strong>
+<hr class="chapter-rule">
 
 好，现在开始，进入今天的正题：Stable Diffusion（字面翻译：稳定扩散），后面简称SD（不是灌篮高手那个SD，不是存储卡SD，是AI画画的SD）。
 
@@ -304,7 +288,6 @@ AI的模式是：给定计算机 1和1两个输入，给定输出的结果是2�
 
 3、如果你的确还要尝试下，并且你的显存在8G以上，可以尝试下lite版本，但是效果会大打折扣；
 
-感觉有点意思，就点个右下角的“在看”吧<br><strong>或者点击下方，关注我的公众号</strong>
 
 <strong>参考文献：</strong>
 

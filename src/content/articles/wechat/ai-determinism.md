@@ -69,5 +69,3 @@ AIGC 爆火初期，我曾想过做一个 AI 算命应用。
 ![用确定性，驯服 AI 的不靠谱 · 配图 2](/media/wechat/ai-determinism/02.webp)
 
 感谢使用！
-
-感觉有点意思，就点个右下角的“在看”吧<br><strong>或者点击下方，关注我的公众号</strong>

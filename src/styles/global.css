@@ -43,13 +43,6 @@
 @font-face {
   font-family: "Space Grotesk";
   font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url(/fonts/font-6.ttf) format("truetype");
-}
-@font-face {
-  font-family: "Space Grotesk";
-  font-style: normal;
   font-weight: 700;
   font-display: swap;
   src: url(/fonts/font-7.ttf) format("truetype");
@@ -90,17 +83,13 @@ a {
 }
 button {
   color: inherit;
-}
-button {
   cursor: pointer;
+  border: 0;
+  background: none;
 }
 a {
   color: inherit;
   text-decoration: none;
-}
-button {
-  border: 0;
-  background: none;
 }
 button:focus-visible,
 a:focus-visible,
@@ -143,7 +132,6 @@ summary {
 .graphic-foot,
 .knowledge-heading,
 .site-footer,
-.archive-caption,
 .article-meta,
 .original-note {
   font-family: var(--display);
@@ -205,14 +193,7 @@ summary {
   background: var(--paper);
 }
 .wordmark {
-  font-family: var(--display);
-  font-size: 25px;
-  letter-spacing: -1.7px;
-  font-weight: 700;
-  white-space: nowrap;
   display: inline-flex;
-  align-items: baseline;
-  gap: 4px;
 }
 .wordmark-art {
   width: 115px;
@@ -573,14 +554,6 @@ summary {
   color: #696961;
   max-width: 520px;
 }
-.archive-caption {
-  font-family: var(--font);
-  display: block;
-  color: var(--muted);
-  font-size: 9px;
-  letter-spacing: 0;
-  margin-top: 9px;
-}
 .about-links {
   display: flex;
   gap: 35px;
@@ -899,7 +872,6 @@ summary {
   letter-spacing: 0.04em;
 }
 .site-footer .wordmark {
-  font-size: 21px;
   color: var(--ink);
 }
 .back-top {
@@ -1077,6 +1049,11 @@ dialog::backdrop {
   margin: 2.1em 0 0.7em;
   font-weight: 500;
 }
+.prose .chapter-rule {
+  border: 0;
+  height: 1px;
+  background: linear-gradient(to right, var(--orange) 32px, var(--line) 32px);
+}
 .prose h3 {
   font-size: 21px;
   margin: 1.7em 0 0.7em;
@@ -1123,9 +1100,6 @@ dialog::backdrop {
 .prose td {
   padding: 10px 15px;
   border: 1px solid var(--line);
-}
-.prose input[type="checkbox"] {
-  accent-color: var(--orange);
 }
 .article-end {
   margin-top: 65px;
@@ -1436,9 +1410,6 @@ dialog::backdrop {
   .site-header nav {
     top: 71px;
   }
-  .wordmark {
-    font-size: 23px;
-  }
   .locale-toggle {
     padding-left: 16px;
   }
@@ -1708,9 +1679,6 @@ dialog::backdrop {
     padding: 25px 6%;
     gap: 20px 12px;
     font-size: 8px;
-  }
-  .site-footer .wordmark {
-    font-size: 21px;
   }
   .site-footer > a:not(.wordmark) {
     font-size: 9px;
