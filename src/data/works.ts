@@ -84,7 +84,7 @@ export const works: Work[] = [
   },
   {
     id: "horoscope",
-    title: "看看星座",
+    title: "日返叠本命",
     englishTitle: "Horoscope",
     category: "miniapp",
     qr: "/media/works/horoscope.jpg",

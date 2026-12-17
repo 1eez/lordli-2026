@@ -45,14 +45,17 @@ export const documents = walk(root).map((file) => {
       ? "项目管理"
       : slug.startsWith("code/")
         ? "编程"
-        : "个人简介";
-  const markdown = source
-    .replace(/^# .+$/m, "")
+        : slug.startsWith("wechat/")
+          ? "公众号备份"
+          : "个人简介";
+  const body = source.replace(/^# .+$/m, "");
+  const date = category === "公众号备份" ? body.match(/^\s*(\d{4}-\d{2}-\d{2})\n/)?.[1] : undefined;
+  const markdown = (date ? body.replace(date, "") : body)
     .replace(
       /\]\((?:(?:\.\.\/)+|\.\/)?images\//g,
       `](${slug.startsWith("product/") ? "/media/product/" : "/media/images/"}`,
     );
-  return { slug, title, category, html: marked.parse(markdown) as string };
+  return { slug, title, category, date, html: marked.parse(markdown) as string };
 });
 export const resources = music.map((article) => ({
   slug: `resources/${article.id}`,
