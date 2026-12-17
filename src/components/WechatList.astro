@@ -1,0 +1,14 @@
+---
+import type { wechat } from '../lib/content';
+interface Props {
+  articles: typeof wechat;
+}
+const { articles } = Astro.props;
+---
+{articles.map((article, i) => (
+  <a class="article-row reveal" href={`/read/${article.slug}/`}>
+    <span class="article-number">{String(i + 1).padStart(2, '0')}</span>
+    <time class="article-category" datetime={article.date}>{article.date}</time>
+    <h3>{article.title}</h3><span class="row-arrow" aria-hidden="true">↗</span>
+  </a>
+))}

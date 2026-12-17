@@ -41,7 +41,7 @@ const profile = {
       <nav id="navigation" aria-label="主导航">
         <a href="/#about" data-zh="关于我" data-en="About">关于我</a>
         <a href="/work/" data-zh="作品" data-en="Work">作品</a>
-        <a href="/#wechat" data-zh="公众号备份" data-en="WeChat">公众号备份</a>
+        <a href="/wechat/" data-zh="公众号备份" data-en="WeChat">公众号备份</a>
         <a href="/#thinking" data-zh="产品理念" data-en="Product">产品理念</a>
         <a href="/#management" data-zh="项目管理" data-en="Projects">项目管理</a>
         <a href="/#programming" data-zh="编程" data-en="Code">编程</a>
@@ -49,7 +49,7 @@ const profile = {
       </nav>
       <div class="header-tools">
         <button class="search-trigger" aria-label="打开全站搜索"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.6"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.6"/></svg><kbd>⌘ K</kbd></button>
-        <button id="locale-toggle" class="locale-toggle" aria-label="Switch to English" hidden={!['/', '/work', '/work/', '/read/index', '/read/index/', '/read/about/skills', '/read/about/skills/'].includes(Astro.url.pathname)}>EN <span>↗</span></button>
+        <button id="locale-toggle" class="locale-toggle" aria-label="Switch to English" hidden={!['/', '/work', '/work/', '/wechat', '/wechat/', '/read/index', '/read/index/', '/read/about/skills', '/read/about/skills/'].includes(Astro.url.pathname)}>EN <span>↗</span></button>
         <button class="menu-toggle" aria-label="展开导航" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button>
       </div>
     </header>

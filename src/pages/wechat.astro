@@ -1,0 +1,18 @@
+---
+import Shell from '../components/Shell.astro';
+import WechatList from '../components/WechatList.astro';
+import { wechat } from '../lib/content';
+---
+<Shell title="公众号备份 · 神来之随笔 — Lord Li" description="按发布时间浏览 Lord Li 在微信公众号「神来之随笔」发表的文章。">
+  <main id="main" class="portfolio-page section-pad" data-pagefind-body>
+    <div class="portfolio-intro">
+      <a href="/#wechat" class="text-link" data-zh="← 返回首页" data-en="← Back home">← 返回首页</a>
+      <p class="eyebrow"><span class="orange-dot"></span> WECHAT ARCHIVE / LordEssay</p>
+      <div class="portfolio-title-row">
+        <h1 data-zh="神来之随笔" data-en="WeChat Archive">神来之随笔</h1>
+        <span class="portfolio-total">{String(wechat.length).padStart(2, '0')}<small data-zh="篇公众号文章" data-en="articles">篇公众号文章</small></span>
+      </div>
+    </div>
+    <div class="article-picks"><WechatList articles={wechat} /></div>
+  </main>
+</Shell>

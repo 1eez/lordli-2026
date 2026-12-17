@@ -20,6 +20,6 @@ const description = document.html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').
     <h1 data-zh={englishTitle ? document.title : undefined} data-en={englishTitle}>{document.title}</h1>
     {englishTitle ? <p class="original-note" data-zh="关于 AI、产品与实践" data-en="AI, product & practice">关于 AI、产品与实践</p> : date ? <p class="original-note">神来之随笔 · <time datetime={date}>{date}</time></p> : <p class="original-note">旧站原文 · 保留原始内容与语言</p>}
     <article class="prose" set:html={document.html} />
-    <a class="text-link article-end" href={date ? "/#wechat" : "/#thinking"} data-zh="继续探索 ↗" data-en="Keep exploring ↗">继续探索 ↗</a>
+    {date ? <a class="text-link article-end" href="/wechat/">浏览全部公众号文章 ↗</a> : <a class="text-link article-end" href="/#thinking" data-zh="继续探索 ↗" data-en="Keep exploring ↗">继续探索 ↗</a>}
   </main>
 </Shell>

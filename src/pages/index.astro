@@ -4,8 +4,8 @@ import WorkCard from '../components/WorkCard.astro';
 import { works, workCategories } from '../data/works';
 import { readFileSync } from 'node:fs';
 const lorenzArtwork = readFileSync('public/media/lorenz-attractor.svg', 'utf8');
-import { documents, resources } from '../lib/content';
-const wechat = documents.filter(d => d.category === '公众号备份').sort((a,b) => (b.date || '').localeCompare(a.date || ''));
+import WechatList from '../components/WechatList.astro';
+import { documents, resources, wechat } from '../lib/content';
 const product = documents.filter(d => d.category === '产品理念').sort((a,b) => a.slug.localeCompare(b.slug));
 const project = documents.filter(d => d.category === '项目管理');
 const code = documents.filter(d => d.category === '编程');
@@ -57,15 +57,13 @@ const picks = [
     <section id="wechat" class="thinking-section section-pad">
       <div class="section-heading reveal">
         <div><p class="eyebrow"><span class="orange-dot"></span> 02 / WECHAT ARCHIVE</p><h2 data-zh="公众号备份" data-en="WeChat Archive">公众号备份</h2></div>
-        <span class="section-side" data-zh={`神来之随笔 · ${wechat.length} 篇文章`} data-en={`LordEssay · ${wechat.length} ARTICLES`}>神来之随笔 · {wechat.length} 篇文章</span>
-      </div>
-      {wechat.map((d,i) => (
-        <a class="article-row reveal" href={`/read/${d.slug}/`}>
-          <span class="article-number">{String(i + 1).padStart(2, '0')}</span>
-          <time class="article-category" datetime={d.date}>{d.date}</time>
-          <h3>{d.title}</h3><span class="row-arrow" aria-hidden="true">↗</span>
+        <a href="/wechat/" class="collection-cta">
+          <span data-zh="浏览全部文章" data-en="View all articles">浏览全部文章</span>
+          <span class="collection-count">{String(wechat.length).padStart(2, '0')}</span>
+          <span class="collection-arrow" aria-hidden="true">↗</span>
         </a>
-      ))}
+      </div>
+      <WechatList articles={wechat.slice(0, 3)} />
     </section>
 
     <section id="about" class="about-section section-pad">

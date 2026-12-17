@@ -57,6 +57,9 @@ export const documents = walk(root).map((file) => {
     );
   return { slug, title, category, date, html: marked.parse(markdown) as string };
 });
+export const wechat = documents
+  .filter((d) => d.category === "公众号备份")
+  .sort((a, b) => (b.date || "").localeCompare(a.date || ""));
 export const resources = music.map((article) => ({
   slug: `resources/${article.id}`,
   title: article.title,
