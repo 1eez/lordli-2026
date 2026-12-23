@@ -5,12 +5,26 @@ export interface Work {
   category: "game" | "miniapp" | "account";
   qr: string;
   featured?: boolean;
+  topPick?: boolean;
   description?: string;
   englishDescription?: string;
 }
 
 // Array order is display order within each category; featured selects homepage work.
 export const works: Work[] = [
+  {
+    id: "doomsday-stockpile",
+    title: "末日囤货",
+    englishTitle: "Doomsday Stockpile",
+    category: "game",
+    qr: "/media/works/doomsday-stockpile.jpg",
+    topPick: true,
+    featured: true,
+    description:
+      "从规则明确的棋牌游戏出发，我开始尝试用 AI 写游戏剧情。在《末日囤货》里，我想看看，当故事没有标准答案时，AI 能把人物写得多鲜活，又能让情节走多远？",
+    englishDescription:
+      "After working on board and card games with clearly defined rules, I began experimenting with AI as a writing partner. With Doomsday Stockpile, I wanted to see how well AI could bring characters to life and carry a story forward when there’s no single right answer.",
+  },
   {
     id: "farm-garden",
     description:

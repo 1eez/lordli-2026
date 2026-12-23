@@ -9,7 +9,7 @@ const category = workCategories.find(category => category.id === work.category)!
   <div class="portfolio-card-top"><span class="portfolio-number">{String(number).padStart(2, '0')}</span><span>{category.label}</span></div>
   <div class="portfolio-card-body">
     <div class="portfolio-card-copy">
-      <p class="portfolio-category"><span class="portfolio-category-dot" aria-hidden="true"></span><span data-zh={category.title} data-en={category.englishTitle}>{category.title}</span></p>
+      <p class="portfolio-category"><span class="portfolio-category-dot" aria-hidden="true"></span><span data-zh={category.title} data-en={category.englishTitle}>{category.title}</span>{work.topPick && <span data-zh="· 最新作品" data-en="· My top pick">· 最新作品</span>}</p>
       <h3>{work.title}</h3>
       <p class="portfolio-english">{work.englishTitle}</p>
       {work.description && <p class="portfolio-description" data-zh={work.description} data-en={work.englishDescription ?? work.description}>{work.description}</p>}

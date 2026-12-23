@@ -3,7 +3,7 @@
   grid-template-columns: repeat(2, minmax(0, 1fr));
   column-gap: 56px;
 }
-.homepage-portfolio > :first-child {
+.homepage-portfolio > .portfolio-card-featured {
   grid-column: 1 / -1;
 }
 .portfolio-card {
